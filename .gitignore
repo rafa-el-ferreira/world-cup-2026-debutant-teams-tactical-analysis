@@ -1,0 +1,6 @@
+# StatsBomb data is licensed and must never be committed
+*.json
+
+# Python cache
+__pycache__/
+*.pyc
